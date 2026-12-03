@@ -83,5 +83,14 @@ const PROJECTS = [
     tags: ['Html', 'Javascript', 'CSS', 'YouTube Data API v3'],
     demoUrl: 'https://yjh-311.github.io/Random-Youtube-Playlist-Player/',
     codeUrl: 'https://github.com/yjh-311/Random-Youtube-Playlist-Player',
+  },
+{
+    title: '독서 관리 앱 Argos',
+    description:
+      '이전 앱인 LiDeXeR에서 도서 수동 추가의 불편함을 줄이기 위해 알라딘 API를 사용하여 도서를 검색하여 추가할 수 있고, 도서 관리 뿐만 아니라 독서 관리 기능이 추가 되어, 이전 앱에서의 문제점을 해결한 앱입니다.',
+    image: 'images/argos.png',
+    tags: ['Java', 'XML', 'ZXing', 'Aladin API'],
+    demoUrl: null,
+    codeUrl: null,
   }
 ]
